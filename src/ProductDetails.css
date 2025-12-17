@@ -1,0 +1,47 @@
+.pd-container {
+    margin-top: 10px;
+    margin-left: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+}
+.pd-head{
+    font-weight: bold;
+    font-size: x-large;
+    margin-bottom: 10px;
+}
+.pd-img {
+    margin-bottom: 10px;
+}
+.pd-about {
+    margin-bottom: 10px;
+}
+.pd-price {
+    margin-bottom: 10px;
+}
+.pd-button {
+    background-color: whitesmoke;
+    color:#e60023;
+    border: 2px solid #e60023;
+    height: 35px;
+    width: 110px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+.pd-button:hover {
+    border: 2px solid #ae001a;
+    background-color:#ffcfd6;
+    color: #ae001a;
+}
+.pd-buy {
+    background-color: #e60023;
+    color: whitesmoke;
+    height: 35px;
+    width: 110px;
+    border-radius: 10px;
+    margin-left: 10px;
+    border: 2px solid #e60023;
+}
+.pd-buy:hover {
+    background-color: #ae001a;
+    border-color: #ae001a;
+}

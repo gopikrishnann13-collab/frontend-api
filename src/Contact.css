@@ -1,0 +1,36 @@
+.contact-container{
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 40px;
+    text-align: center;
+    margin-right: 40px;
+    
+}
+.contact-head {
+    font-size: x-large;
+    font-weight: bold;
+    margin-top: 150px;
+    color: #e60023;
+    padding-top: 65px;
+}
+.low-contact {
+    display: flex;
+    gap: 100px;
+    margin-top: 100px;
+    margin-left: 255px;
+}
+.low-contact-head {
+    font-size: large;
+    font-weight: bold;
+    color: #e60023;
+}
+.contact-icon {
+  font-size: 36px;
+  color: #e60023;
+}
+.low-contact-box{
+box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+height: 125px;
+width: 250px;
+border-radius: 18px;
+padding-top: 12px;
+}
