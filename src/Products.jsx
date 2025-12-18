@@ -3,13 +3,12 @@ import { Link } from "react-router-dom";
 import "./Products.css";
 
 function Products() {
-  console.log("🔥 PRODUCTS COMPONENT MOUNTED 🔥");
 
   const [products, setProducts] = useState([]);
 
   useEffect(() => {
     console.log("🚀 FETCHING PRODUCTS...");
-    fetch("http://localhost:5000/api/products")
+    fetch("http://13.233.157.118:5000/api/products")
       .then(res => res.json())
       .then(data => {
         console.log("✅ PRODUCTS FROM API:", data);
